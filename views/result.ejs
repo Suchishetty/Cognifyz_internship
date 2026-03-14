@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Result</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar bg-dark text-white p-3 shadow">
+    <span class="navbar-brand">Cognifyz Internship</span>
+  </nav>
+
+  <!-- Success Banner -->
+  <section class="hero">
+    <h1>✅ Submission Successful</h1>
+    <p class="lead">Here’s a summary of your details</p>
+  </section>
+
+  <!-- Result Card -->
+  <div class="container result-card animate-card">
+    <h3 class="text-primary mb-3">Submission Summary</h3>
+    <ul class="list-group">
+      <li class="list-group-item"><strong>Name:</strong> <%= name %></li>
+      <li class="list-group-item"><strong>Email:</strong> <%= email %></li>
+      <li class="list-group-item"><strong>Phone:</strong> <%= phone %></li>
+      <li class="list-group-item"><strong>Password Strength:</strong> <%= passwordStrength %></li>
+    </ul>
+    <div class="text-center mt-4">
+      <a href="/items" class="btn-start">➡ Go to Items</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Cognifyz Tech Internship</p>
+  </footer>
+</body>
+</html>

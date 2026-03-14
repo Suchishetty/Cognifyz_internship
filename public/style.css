@@ -1,0 +1,208 @@
+/* General page styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #e3f2fd, #f9f9f9);
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+/* Navbar */
+.navbar {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* Form card */
+.form-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+.form-card h2 {
+  margin-bottom: 20px;
+  color: #34495e;
+}
+.form-group {
+  margin-bottom: 15px;
+}
+label {
+  font-weight: bold;
+}
+input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+input:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+/* Buttons */
+button, .btn-primary {
+  padding: 12px;
+  background: #3498db;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+button:hover, .btn-primary:hover {
+  background: #1d6fa5;
+  transform: translateY(-2px);
+}
+
+/* Footer */
+footer {
+  background: #2c3e50;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+footer a {
+  color: #f1c40f;
+  text-decoration: none;
+}
+footer a:hover {
+  color: #fff;
+}
+
+/* Result page banner */
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+.hero p {
+  font-size: 1.2rem;
+}
+
+/* Result card list */
+.result-card ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.result-card li {
+  background: #f9f9f9;
+  margin-bottom: 8px;
+  padding: 12px;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+
+/* Hero section with animated background */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #3498db, #2c3e50);
+  color: #fff;
+  text-align: center;
+  overflow: hidden;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  z-index: 2;
+}
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  z-index: 2;
+}
+
+/* Floating background shapes */
+.background-shapes {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  overflow: hidden;
+  z-index: 1;
+}
+.background-shapes::before,
+.background-shapes::after {
+  content: '';
+  position: absolute;
+  width: 200px; height: 200px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 50%;
+  animation: float 12s infinite ease-in-out;
+}
+.background-shapes::before {
+  top: 20%; left: 10%;
+}
+.background-shapes::after {
+  bottom: 20%; right: 15%;
+  animation-delay: 6s;
+}
+
+@keyframes float {
+  0% { transform: translateY(0) translateX(0); }
+  50% { transform: translateY(-30px) translateX(20px); }
+  100% { transform: translateY(0) translateX(0); }
+}
+
+/* Animated Start Button */
+.btn-start {
+  font-size: 1.2rem;
+  padding: 12px 30px;
+  border-radius: 8px;
+  background: #f1c40f;
+  color: #2c3e50;
+  font-weight: bold;
+  text-decoration: none;
+  animation: pulse 1.5s infinite;
+  transition: transform 0.2s ease;
+  z-index: 2;
+}
+.btn-start:hover {
+  transform: translateY(-3px);
+}
+@keyframes pulse {
+  0% { transform: scale(1); box-shadow: 0 0 0 rgba(241,196,15,0.7); }
+  50% { transform: scale(1.05); box-shadow: 0 0 20px rgba(241,196,15,0.9); }
+  100% { transform: scale(1); box-shadow: 0 0 0 rgba(241,196,15,0.7); }
+}
+
+
+/* Items list */
+#itemsList li {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+#itemsList li:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-card {
+  animation: fadeInUp 0.8s ease;
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
